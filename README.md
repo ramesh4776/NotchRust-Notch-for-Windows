@@ -12,7 +12,7 @@
   <a href="https://notchrust-license.ramesh-siva4776.workers.dev">Website &amp; Download</a> ·
   <a href="https://notchrust-license.ramesh-siva4776.workers.dev/buy">Buy Lifetime License (₹100)</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
-  <a href="https://github.com/ramesh4776/NotchRust-Releases/issues">Report an Issue</a>
+  <a href="https://github.com/ramesh4776/NotchRust-Notch-for-Windows/issues">Report an Issue</a>
 </p>
 
 <p align="center">
