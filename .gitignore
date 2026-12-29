@@ -1,0 +1,10 @@
+# Installers belong in GitHub Releases, not in Git commits
+*.exe
+*.msi
+*.msix
+*.msixbundle
+*.zip
+*.sig
+*.log
+.DS_Store
+Thumbs.db
