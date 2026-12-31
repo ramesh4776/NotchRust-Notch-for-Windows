@@ -9,8 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://notchrust-license.ramesh-siva4776.workers.dev">Website &amp; Download</a> ·
-  <a href="https://notchrust-license.ramesh-siva4776.workers.dev/buy">Buy Lifetime License (₹100)</a> ·
+  <a href="https://get.microsoft.com/installer/download/9N94R1CM3SR5?mode=direct">Download Installer</a> ·
+  <a href="https://apps.microsoft.com/detail/9N94R1CM3SR5">Microsoft Store</a> ·
+  <a href="https://notchrust-license.ramesh-siva4776.workers.dev">Website</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="https://github.com/ramesh4776/NotchRust-Notch-for-Windows/issues">Report an Issue</a>
 </p>
@@ -26,10 +27,12 @@ This repository is for **official releases, documentation, and issue tracking on
 **NotchRust** is proprietary software — source code is private and not distributed here. See [LICENSE](LICENSE).
 
 ## Download & Licensing
+- **Direct Installer (Microsoft Store)**: [Download NotchRust Installer](https://get.microsoft.com/installer/download/9N94R1CM3SR5?mode=direct)
+- **Microsoft Store Page**: [apps.microsoft.com/detail/9N94R1CM3SR5](https://apps.microsoft.com/detail/9N94R1CM3SR5)
 - **Website**: [notchrust-license.ramesh-siva4776.workers.dev](https://notchrust-license.ramesh-siva4776.workers.dev)
 - **Trial**: 3-day free trial included.
 - **Lifetime license**: ₹100 INR (one-time payment) via [Buy page](https://notchrust-license.ramesh-siva4776.workers.dev/buy).
-- **Auto-updates**: Existing desktop installs update automatically when a new release is published.
+- **Auto-updates**: Delivered automatically via the Microsoft Store.
 
 ## Features
 - **Interactive top-edge notch**: Switch between **Notch**, **Pill**, and **Slim** shapes; hover to preview or click to open; auto-hides behind fullscreen apps, games, and screenshot tools.
