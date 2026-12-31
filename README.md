@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://get.microsoft.com/installer/download/9N94R1CM3SR5?mode=direct">
-    <img src="assets/ms-store-glass-btn.png" alt="Download NotchRust from Microsoft Store" width="280" />
+    <img src="assets/ms-store-glass-btn-white.png" alt="Download NotchRust from Microsoft Store" width="280" />
   </a>
 </p>
 
